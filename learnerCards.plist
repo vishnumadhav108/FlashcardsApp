@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>answers</key>
+	<array>
+		<string>14</string>
+		<string>Mali</string>
+		<string>Wheels</string>
+		<string>Yellow</string>
+		<string>Earth</string>
+		<string>2025</string>
+		<string>Green</string>
+		<string>Rain</string>
+		<string>49</string>
+		<string>Vishnu</string>
+		<string>Friday</string>
+	</array>
+	<key>currentQuestionIndex</key>
+	<integer>10</integer>
+	<key>questions</key>
+	<array>
+		<string>How much is 7+7 ?</string>
+		<string>In what country is Timbuktu ?</string>
+		<string>What rotates when you ride a bike ?</string>
+		<string>What color is a school bus ?</string>
+		<string>What planet are we on ?</string>
+		<string>What year is it ?</string>
+		<string>What color is grass ?</string>
+		<string>What falls from the sky when clouds are grey ?</string>
+		<string>How much is 7x7 ?</string>
+		<string>What is your name?</string>
+		<string>What day is it?</string>
+	</array>
+</dict>
+</plist>
